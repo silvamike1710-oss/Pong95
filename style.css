@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tahoma", "MS Sans Serif", "Segoe UI", sans-serif;
+  font-size: 11px;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* ── Desktop ── */
+.desktop {
+  width: 100vw;
+  height: 100vh;
+  background-color: #008080;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* ── Window ── */
+.window {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #dfdfdf #000 #000 #dfdfdf;
+  box-shadow: 1px 1px 0 #000;
+  width: 700px;
+}
+
+/* ── Title Bar ── */
+.title-bar {
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 3px;
+  font-weight: bold;
+  font-size: 11px;
+  height: 22px;
+}
+
+.title-bar-text {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 2px;
+}
+
+.title-icon {
+  font-size: 10px;
+}
+
+.title-bar-controls {
+  display: flex;
+  gap: 2px;
+}
+
+.title-btn {
+  width: 16px;
+  height: 14px;
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #fff #000 #000 #fff;
+  font-size: 9px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-family: "Tahoma", sans-serif;
+}
+
+.title-btn:active {
+  border-color: #000 #fff #fff #000;
+}
+
+.title-btn-close {
+  font-size: 11px;
+}
+
+/* ── Menu Bar ── */
+.menu-bar {
+  background: #c0c0c0;
+  padding: 2px 4px;
+  border-bottom: 1px solid #808080;
+  display: flex;
+  gap: 8px;
+}
+
+.menu-item {
+  padding: 1px 6px;
+  cursor: default;
+}
+
+.menu-item:hover {
+  background: #000080;
+  color: #fff;
+}
+
+/* ── Window Body ── */
+.window-body {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ── Score Panel ── */
+.status-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.score-fieldset {
+  border: 2px groove #c0c0c0;
+  padding: 4px 12px 6px;
+  flex: 1;
+}
+
+.score-fieldset legend {
+  padding: 0 4px;
+  font-size: 11px;
+}
+
+.scores {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.score-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.score-box label {
+  font-size: 10px;
+  color: #000;
+}
+
+.score-value {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: "Courier New", monospace;
+  background: #000;
+  color: #0f0;
+  padding: 2px 12px;
+  border: 2px inset #c0c0c0;
+  min-width: 48px;
+  text-align: center;
+}
+
+.score-divider {
+  font-size: 18px;
+  color: #808080;
+}
+
+.controls-hint {
+  font-size: 10px;
+  color: #000;
+  white-space: nowrap;
+}
+
+/* ── Game Canvas ── */
+.game-container {
+  border: 2px inset #c0c0c0;
+  background: #000;
+  display: flex;
+  justify-content: center;
+}
+
+#pong-canvas {
+  display: block;
+}
+
+/* ── Buttons ── */
+.button-row {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.win95-btn {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #fff #000 #000 #fff;
+  padding: 4px 16px;
+  font-family: "Tahoma", "MS Sans Serif", sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  min-width: 80px;
+}
+
+.win95-btn:active,
+.win95-btn.pressed {
+  border-color: #000 #fff #fff #000;
+  padding: 5px 15px 3px 17px;
+}
+
+.win95-btn:focus {
+  outline: 1px dotted #000;
+  outline-offset: -4px;
+}
+
+/* ── Status Bar ── */
+.status-bar {
+  display: flex;
+  border: 1px inset #c0c0c0;
+  margin-top: 2px;
+}
+
+.status-bar-field {
+  padding: 2px 6px;
+  border-right: 1px inset #c0c0c0;
+  font-size: 11px;
+}
+
+.status-bar-grow {
+  flex: 1;
+}
+
+.status-bar-field:last-child {
+  border-right: none;
+}
+
+/* ── Taskbar ── */
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: #c0c0c0;
+  border-top: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 4px;
+  z-index: 100;
+}
+
+.start-btn {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #fff #000 #000 #fff;
+  padding: 2px 8px;
+  font-family: "Tahoma", "MS Sans Serif", sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+}
+
+.start-btn:active {
+  border-color: #000 #fff #fff #000;
+}
+
+.start-icon {
+  font-size: 12px;
+}
+
+.taskbar-window {
+  background: #c0c0c0;
+  border: 2px solid;
+  border-color: #000 #fff #fff #000;
+  padding: 2px 8px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  max-width: 160px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.taskbar-window.active {
+  border-color: #000 #fff #fff #000;
+  background: #dfdfdf;
+}
+
+.taskbar-clock {
+  margin-left: auto;
+  border: 1px inset #c0c0c0;
+  padding: 2px 8px;
+  font-size: 11px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+}

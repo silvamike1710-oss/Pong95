@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pong95</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="desktop">
+    <div class="window" id="game-window">
+      <div class="title-bar">
+        <div class="title-bar-text">
+          <span class="title-icon">🎮</span>
+          Pong95.exe
+        </div>
+        <div class="title-bar-controls">
+          <button class="title-btn" aria-label="Minimize">_</button>
+          <button class="title-btn" aria-label="Maximize">□</button>
+          <button class="title-btn title-btn-close" aria-label="Close">×</button>
+        </div>
+      </div>
+
+      <div class="menu-bar">
+        <span class="menu-item">Game</span>
+        <span class="menu-item">Options</span>
+        <span class="menu-item">Help</span>
+      </div>
+
+      <div class="window-body">
+        <div class="status-panel">
+          <fieldset class="score-fieldset">
+            <legend>Score</legend>
+            <div class="scores">
+              <div class="score-box">
+                <label>Player 1</label>
+                <span id="score-left" class="score-value">0</span>
+              </div>
+              <div class="score-divider">—</div>
+              <div class="score-box">
+                <label>Player 2</label>
+                <span id="score-right" class="score-value">0</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="controls-hint">
+            <strong>P1:</strong> W / S &nbsp;|&nbsp; <strong>P2:</strong> ↑ / ↓
+          </div>
+        </div>
+
+        <div class="game-container">
+          <canvas id="pong-canvas" width="640" height="400"></canvas>
+        </div>
+
+        <div class="button-row">
+          <button class="win95-btn" id="btn-start">Start Game</button>
+          <button class="win95-btn" id="btn-pause">Pause</button>
+          <button class="win95-btn" id="btn-reset">Reset</button>
+        </div>
+
+        <div class="status-bar">
+          <div class="status-bar-field">Ready</div>
+          <div class="status-bar-field status-bar-grow" id="status-message">Press Start Game to begin</div>
+          <div class="status-bar-field">Pong95 v1.0</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="taskbar">
+      <button class="start-btn">
+        <span class="start-icon">🪟</span>
+        Start
+      </button>
+      <div class="taskbar-window active">
+        <span>🎮</span> Pong95.exe
+      </div>
+      <div class="taskbar-clock" id="clock">12:00 PM</div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
